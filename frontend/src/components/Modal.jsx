@@ -1,0 +1,1 @@
+export default function Modal({title,children,onClose}){return <div className="modalBackdrop"><div className="modal"><div className="toolbar"><h2>{title}</h2><button className="btn gray" onClick={onClose}>Close</button></div>{children}</div></div>}

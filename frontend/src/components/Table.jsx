@@ -1,0 +1,1 @@
+export default function Table({rows=[]}){if(!rows.length)return <div className="card muted">No records found</div>;const keys=Object.keys(rows[0]);return <table className="table"><thead><tr>{keys.map(k=><th key={k}>{k}</th>)}</tr></thead><tbody>{rows.map((r,i)=><tr key={i}>{keys.map(k=><td key={k}>{String(r[k]??'')}</td>)}</tr>)}</tbody></table>}
